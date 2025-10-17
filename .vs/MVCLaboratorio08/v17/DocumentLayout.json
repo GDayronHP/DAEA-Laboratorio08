@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|c:\\users\\alumno\\desktop\\mvclaboratorio08\\mvclaboratorio08\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|solutionrelative:mvclaboratorio08\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|c:\\users\\alumno\\desktop\\mvclaboratorio08\\mvclaboratorio08\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|solutionrelative:mvclaboratorio08\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|c:\\users\\alumno\\desktop\\mvclaboratorio08\\mvclaboratorio08\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|solutionrelative:mvclaboratorio08\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|c:\\users\\alumno\\desktop\\mvclaboratorio08\\mvclaboratorio08\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|solutionrelative:mvclaboratorio08\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|c:\\users\\alumno\\desktop\\mvclaboratorio08\\mvclaboratorio08\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|solutionrelative:mvclaboratorio08\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|c:\\users\\alumno\\desktop\\mvclaboratorio08\\mvclaboratorio08\\views\\people\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|solutionrelative:mvclaboratorio08\\views\\people\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|c:\\users\\alumno\\desktop\\mvclaboratorio08\\mvclaboratorio08\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|solutionrelative:mvclaboratorio08\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|c:\\users\\alumno\\desktop\\mvclaboratorio08\\mvclaboratorio08\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|solutionrelative:mvclaboratorio08\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|c:\\users\\alumno\\desktop\\mvclaboratorio08\\mvclaboratorio08\\models\\personmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|solutionrelative:mvclaboratorio08\\models\\personmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|c:\\users\\alumno\\desktop\\mvclaboratorio08\\mvclaboratorio08\\controllers\\peoplecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47DB7E34-4636-4F81-9EC8-3F8A3BE7B368}|MVCLaboratorio08\\MVCLaboratorio08.csproj|solutionrelative:mvclaboratorio08\\controllers\\peoplecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Views\\People\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCLaboratorio08\\Views\\People\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Views\\People\\Index.cshtml",
+              "RelativeToolTip": "MVCLaboratorio08\\Views\\People\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T01:10:59.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "MVCLaboratorio08\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "MVCLaboratorio08\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADIAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T00:44:33.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "MVCLaboratorio08\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "MVCLaboratorio08\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAUwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:32:44.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductModel.cs",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Models\\ProductModel.cs",
+              "RelativeDocumentMoniker": "MVCLaboratorio08\\Models\\ProductModel.cs",
+              "ToolTip": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Models\\ProductModel.cs",
+              "RelativeToolTip": "MVCLaboratorio08\\Models\\ProductModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:30:40.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MVCLaboratorio08\\Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "MVCLaboratorio08\\Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T00:44:58.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVCLaboratorio08\\Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "MVCLaboratorio08\\Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAD0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T00:39:09.858Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "MVCLaboratorio08\\Views\\Product\\Details.cshtml",
+              "ToolTip": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "MVCLaboratorio08\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwDEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T00:37:33.855Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCLaboratorio08\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "MVCLaboratorio08\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAADMAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-17T00:33:01.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PeopleController.cs",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Controllers\\PeopleController.cs",
+              "RelativeDocumentMoniker": "MVCLaboratorio08\\Controllers\\PeopleController.cs",
+              "ToolTip": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Controllers\\PeopleController.cs",
+              "RelativeToolTip": "MVCLaboratorio08\\Controllers\\PeopleController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:18:15.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PersonModel.cs",
+              "DocumentMoniker": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Models\\PersonModel.cs",
+              "RelativeDocumentMoniker": "MVCLaboratorio08\\Models\\PersonModel.cs",
+              "ToolTip": "C:\\Users\\Alumno\\Desktop\\MVCLaboratorio08\\MVCLaboratorio08\\Models\\PersonModel.cs",
+              "RelativeToolTip": "MVCLaboratorio08\\Models\\PersonModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T00:14:28Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
